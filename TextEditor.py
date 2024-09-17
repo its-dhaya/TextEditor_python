@@ -1,3 +1,4 @@
+import utils.session
 from tkinter.filedialog import askopenfile, asksaveasfile
 from tkinter.messagebox import showerror
 from tkinter import *
